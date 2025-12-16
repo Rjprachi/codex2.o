@@ -1,1 +1,2 @@
 Public commit 1
+Public commit 2
